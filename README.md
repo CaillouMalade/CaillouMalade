@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/header.png" alt="CaillouMalade: Data science student. Building stuff I need for fun (and some things nobody asked for)." width="830">
+</p>
 
-<!--
-**Arthur-Brht/Arthur-Brht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/CaillouMalade/Pitwall">
+    <img src="assets/pitwall.png" alt="Pitwall: A Mac and Windows app for track-day weather, putting rain radar and several forecast models side by side so you can see where they disagree." width="830">
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/CaillouMalade/Toolshed">
+    <img src="assets/toolshed.png" alt="Toolshed: A local app for separating a song into individual instrument tracks and turning them into readable scores and playable guitar tabs." width="830">
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/CaillouMalade/Atelier">
+    <img src="assets/atelier.png" alt="Atelier: A local desktop fork of T3 Code that keeps coding agents, a terminal, Git and a Markdown scratchpad in one window." width="830">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CaillouMalade/Murmure">
+    <img src="assets/murmure.png" alt="Murmure: A macOS menu-bar app for recording and dictation that transcribes locally or over SSH on another computer and exports Markdown notes." width="830">
+  </a>
+</p>
