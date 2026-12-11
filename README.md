@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/CaillouMalade/manuscrit-app">
+    <img src="assets/manuscrit.png" alt="Manuscrit: A self-hosted Markdown notes app with a Notion-style block editor, where one computer keeps the plain-file vault and your other devices sync to it." width="830">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/CaillouMalade/Pitwall">
     <img src="assets/pitwall.png" alt="Pitwall: A Mac and Windows app for track-day weather, putting rain radar and several forecast models side by side so you can see where they disagree." width="830">
   </a>
